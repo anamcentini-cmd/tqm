@@ -1,0 +1,6 @@
+{
+  "name": "Asesmen Diagnostik MI",
+  "description": "Sistem Asesmen Diagnostik Literasi dan Numerasi Madrasah Ibtidaiyah MI berbasis AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
